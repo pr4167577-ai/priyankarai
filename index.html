@@ -1,1 +1,75 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Priyankarai — shopping for men and women. Browse our collection and call to place an order.">
+<title>Priyankarai | Shopping for Everyone</title>
+<style>
+:root{--ink:#211b24;--muted:#6e6670;--accent:#a23b69;--soft:#fff4f8;--line:#eee5ea}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.top{background:#261d27;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 7%;border-bottom:1px solid var(--line);gap:20px}
+.logo{font-family:Georgia,serif;font-size:30px;font-weight:bold;letter-spacing:.3px;color:var(--accent)}
+nav{display:flex;gap:24px;font-size:14px}nav a:hover{color:var(--accent)}
+.hero{padding:76px 7%;background:linear-gradient(110deg,#fff4f8,#f8e9ef 65%,#f4dfe8);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font: bold clamp(38px,5vw,64px)/1.08 Georgia,serif;margin:16px 0}
+.hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:560px}
+.btn{display:inline-block;background:var(--accent);color:white;padding:14px 23px;border-radius:4px;margin:12px 10px 0 0;font-weight:bold;font-size:14px}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.hero-art{min-height:280px;border-radius:48% 48% 8px 8px;background:linear-gradient(145deg,#e7b9cb,#f8e6ed);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:#74334f;font:italic 30px Georgia,serif}
+section{padding:60px 7%}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font: bold 34px Georgia,serif;margin:8px}.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:var(--soft);padding:32px 24px;border:1px solid var(--line);border-radius:8px;text-align:center}
+.tile .symbol{font-size:38px}.tile h3{font: bold 23px Georgia,serif;margin:14px 0 8px}.tile p{color:var(--muted);line-height:1.6;font-size:14px}
+.about{background:#fbf8fa;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about h2{font: bold 34px Georgia,serif}.about p{color:var(--muted);line-height:1.8}
+.contact{background:#2b202a;color:#fff}.contact .section-head p{color:#dfd2dc}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:900px;margin:auto}
+.contact-card{background:#3a2b38;padding:25px;border-radius:8px}.contact-card p{line-height:1.7;color:#e8dce5}
+footer{padding:24px 7%;background:#1d171e;color:#cfc2cc;text-align:center;font-size:13px}
+.small{font-size:12px;color:var(--muted)}
+@media(max-width:700px){header{padding:16px 5%;flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:10px}.hero{grid-template-columns:1fr;padding:55px 6%}.hero-art{min-height:180px}.grid,.about,.contact-grid{grid-template-columns:1fr}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<div class="top">Welcome to Priyankarai • Shopping for Men & Women</div>
+<header>
+  <a class="logo" href="#">Priyankarai</a>
+  <nav><a href="#home">Home</a><a href="#collections">Collections</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">Your everyday shopping destination</div>
+    <h1>Style and essentials, all in one place.</h1>
+    <p>Discover a thoughtfully selected range of shopping products for men and women. Browse our collections and contact us by phone to ask about products and place your order.</p>
+    <a class="btn" href="#collections">Explore Collections</a>
+    <a class="btn alt" href="#contact">Contact Us</a>
+  </div>
+  <div class="hero-art">Find your<br>everyday style</div>
+</section>
+<section id="collections">
+  <div class="section-head"><div class="eyebrow">Browse by category</div><h2>Our Collections</h2><p>Explore shopping categories for every day.</p></div>
+  <div class="grid">
+    <article class="tile"><div class="symbol">👔</div><h3>Men's Collection</h3><p>Explore men's shopping and lifestyle products. Contact us for current availability and details.</p></article>
+    <article class="tile"><div class="symbol">👜</div><h3>Women's Collection</h3><p>Browse women's shopping, fashion and lifestyle categories. Ask us about available products.</p></article>
+    <article class="tile"><div class="symbol">🛍️</div><h3>Everyday Essentials</h3><p>Discover useful everyday items and more products added to our collection.</p></article>
+  </div>
+</section>
+<section class="about" id="about">
+  <div><div class="eyebrow">About Priyankarai</div><h2>Shopping made simple.</h2></div>
+  <div><p>Priyankarai is a proprietorship shopping business offering product categories for men and women. Customers can contact us directly to enquire about products, confirm availability and place orders.</p><p class="small">Product images, exact product listings, prices, delivery terms and return policy should be added only after they are confirmed by the business.</p></div>
+</section>
+<section class="contact" id="contact">
+  <div class="section-head"><div class="eyebrow">We are here to help</div><h2>Contact Priyankarai</h2><p>Call us for product enquiries and orders.</p></div>
+  <div class="contact-grid">
+    <div class="contact-card"><h3>Call to Order</h3><p>Phone: <strong><a href="tel:09973991384">09973991384</a></strong></p><p>Call 09973991384 for product enquiries and orders.</p></div>
+    <div class="contact-card"><h3>Business Address</h3><p>Ground Floor, KH NO, Block B,<br>Near Salempur Maira, Salempur Majra,<br>New Delhi, Delhi, India</p><p class="small">Please add the complete Khasra/House number and PIN code before publishing.</p></div>
+  </div>
+</section>
+</main>
+<footer>© <span id="year">2026</span> Priyankarai. All rights reserved.</footer>
+</body>
+</html>
