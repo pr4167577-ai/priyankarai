@@ -53,3 +53,89 @@ section.products{max-width:1280px;margin:auto;padding:42px 5%;scroll-margin-top:
 <section class="about"><div class="tag">About us</div><h2 style="font: bold 30px Georgia;color:#261f25">Welcome to Priyankarai</h2><p>Priyankarai is a proprietorship shopping business. Browse fashion, beauty and everyday products. Contact us to confirm availability, size, colour and final price.</p></section>
 <section class="contact" id="contact"><div class="tag" style="color:#f5b8d0">Need help?</div><h2 style="font: bold 30px Georgia">Contact Priyankarai</h2><p>Call / WhatsApp: <b>09973991384</b><br>Ground Floor, KH NO, Block B, Near Salempur Maira,<br>Salempur Majra, New Delhi, Delhi, India</p><a class="btn" href="https://wa.me/919973991384?text=Hello%20Priyankarai%2C%20I%20have%20a%20shopping%20enquiry">WhatsApp Us</a><a class="btn" href="tel:09973991384">Call Now</a></section>
 <footer>© 2026 Priyankarai. All rights reserved.</footer></body></html>
+<!-- PRIYANKARAI: AUTO-PLACE NEW PRODUCTS
+     Paste this whole block immediately before </body> in index.html.
+     Add new products inside the PRODUCTS array. The category value decides
+     which section receives the product: men, women, cosmetics, essentials.
+-->
+<script>
+const PRIYANKARAI_PRODUCTS = [
+  {
+    category: "men",
+    name: "Example Men's Shirt",
+    price: "599",
+    image: "https://example.com/mens-shirt.jpg",
+    description: "Add a short product description"
+  },
+  {
+    category: "women",
+    name: "Example Saree",
+    price: "1299",
+    image: "https://example.com/saree.jpg",
+    description: "Add a short product description"
+  },
+  {
+    category: "cosmetics",
+    name: "Example Lipstick",
+    price: "249",
+    image: "https://example.com/lipstick.jpg",
+    description: "Add a short product description"
+  },
+  {
+    category: "essentials",
+    name: "Example Handbag",
+    price: "799",
+    image: "https://example.com/handbag.jpg",
+    description: "Add a short product description"
+  }
+];
+
+(function () {
+  const targets = {
+    men: "#men .grid",
+    women: "#women .grid",
+    cosmetics: "#cosmetics .grid",
+    essentials: "#essentials .grid"
+  };
+
+  const phone = "919973991384";
+
+  PRIYANKARAI_PRODUCTS.forEach(product => {
+    const target = targets[product.category];
+    const grid = target ? document.querySelector(target) : null;
+    if (!grid) return;
+
+    const message = encodeURIComponent(
+      `Hello Priyankarai, I want to order ${product.name}. Please confirm availability and final price.`
+    );
+
+    const card = document.createElement("article");
+    card.className = "item";
+    card.innerHTML = `
+      <div class="pic">
+        <img src="${product.image}" alt="${product.name}"
+          style="width:100%;height:100%;object-fit:cover"
+          onerror="this.style.display='none';this.parentElement.textContent='🛍️'">
+      </div>
+      <div class="info">
+        <span class="kind">${product.category}</span>
+        <h3></h3>
+        <div class="desc"></div>
+        <div class="price"></div>
+        <a class="order" target="_blank" rel="noopener"
+          href="https://wa.me/${phone}?text=${message}">Order Now</a>
+      </div>`;
+    card.querySelector("h3").textContent = product.name;
+    card.querySelector(".desc").textContent = product.description || "";
+    card.querySelector(".price").textContent = "₹" + product.price;
+    grid.appendChild(card);
+  });
+})();
+</script>
+
+<!-- HOW TO ADD MORE:
+     Copy one object in PRIYANKARAI_PRODUCTS and edit it.
+     category must be exactly: "men", "women", "cosmetics", or "essentials".
+     Replace the example image URL with a direct, publicly accessible image URL.
+     Replace example names/prices with real products and confirmed prices.
+-->
