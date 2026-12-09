@@ -2,116 +2,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171717">
-  <title>Priyankarai | Fashion, Cosmetics & Lifestyle Shopping</title>
-  <meta name="description" content="Explore men's fashion, women's fashion, cosmetics and everyday essentials at Priyankarai. Contact us on WhatsApp for orders and availability.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171717">
+<title>Priyankarai | Fasion Cosmetics & Lifestyle Shopping</title>
+<meta name="description" content="Explore men's fashion, women's fashion, cosmetics and everyday essentials at Priyankarai. Contact us on WhatsApp for orders and availability.">
 
-  <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fff;line-height:1.6}
-    a{text-decoration:none;color:inherit}
-    img{width:100%;display:block;object-fit:cover}
-    button{cursor:pointer;border:0}
-    :root{--dark:#171717;--gold:#c49a55;--light:#f8f6f2}
-    .topbar{background:var(--dark);color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:1px}
-    header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px #0000000b}
-    .nav{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .logo{font-size:27px;font-weight:800;letter-spacing:2px;color:var(--dark)}
-    .logo span{color:var(--gold)}
-    .navlinks{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:600}
-    .navlinks a:hover{color:var(--gold)}
-    .navbtn{background:var(--dark);color:#fff;padding:11px 18px;border-radius:4px;font-size:13px}
-    .hero{min-height:490px;background:linear-gradient(90deg,#0009,#0002),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
-    .hero-content{max-width:1200px;width:100%;margin:auto;padding:65px 25px}
-    .eyebrow{color:#e9c78d;letter-spacing:3px;font-size:12px;font-weight:bold}
-    .hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;max-width:650px;margin:15px 0}
-    .hero p{max-width:490px;color:#eee;font-size:16px;margin-bottom:28px}
-    .btn{display:inline-block;padding:13px 23px;border-radius:4px;font-size:13px;font-weight:bold;letter-spacing:.5px;margin:4px}
-    .btn-gold{background:var(--gold);color:#fff}
-    .btn-white{background:white;color:#222}
-    .section{max-width:1200px;margin:auto;padding:65px 20px}
-    .section-head{text-align:center;margin-bottom:32px}
-    .section-head small{color:var(--gold);font-weight:bold;letter-spacing:2px}
-    .section-head h2{font-size:30px;margin:7px 0;color:#222}
-    .section-head p{color:#777;font-size:14px}
-    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-    .category{position:relative;height:260px;overflow:hidden;border-radius:7px;background:#eee}
-    .category img{height:100%;transition:.5s}
-    .category:hover img{transform:scale(1.07)}
-    .category:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#0009)}
-    .category-title{position:absolute;z-index:1;bottom:18px;left:18px;color:#fff}
-    .category-title h3{font-size:21px}
-    .category-title span{font-size:12px}
-    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-    .product{border:1px solid #eee;border-radius:7px;overflow:hidden;background:#fff;transition:.25s}
-    .product:hover{box-shadow:0 8px 25px #00000012;transform:translateY(-4px)}
-    .product img{height:245px;background:#f5f5f5}
-    .product-info{padding:15px}
-    .tag{font-size:10px;color:#a47a39;text-transform:uppercase;letter-spacing:1px;font-weight:bold}
-    .product h3{font-size:16px;margin:5px 0}
-    .product p{font-size:12px;color:#777;margin-bottom:12px}
-    .order-btn{display:block;text-align:center;background:var(--dark);color:white;padding:11px;border-radius:4px;font-size:12px;font-weight:bold}
-    .order-btn:hover{background:var(--gold)}
-    .banner{background:var(--light);display:grid;grid-template-columns:1fr 1fr;align-items:center}
-    .banner img{height:350px}
-    .banner-text{padding:40px}
-    .banner-text h2{font-size:32px;line-height:1.2;margin:10px 0}
-    .banner-text p{color:#666;font-size:14px;margin-bottom:18px}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .feature{text-align:center;padding:25px 15px;border:1px solid #eee;border-radius:7px}
-    .feature .emoji{font-size:30px}
-    .feature h3{font-size:16px;margin:10px 0 5px}
-    .feature p{font-size:13px;color:#777}
-    .contact{background:#171717;color:white;text-align:center;padding:55px 20px}
-    .contact h2{font-size:30px;margin-bottom:10px}
-    .contact p{color:#ccc;font-size:14px;margin:8px auto;max-width:650px}
-    .contact-details{margin:22px auto;line-height:2;font-size:14px}
-    footer{background:#101010;color:#ccc;padding:35px 20px}
-    .footer-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
-    footer h3{color:white;margin-bottom:12px}
-    footer p,footer a{font-size:13px;color:#bbb}
-    footer a{display:block;margin:7px 0}
-    footer a:hover{color:var(--gold)}
-    .copyright{text-align:center;border-top:1px solid #333;margin-top:25px;padding-top:20px;font-size:12px;color:#999}
-    .float-wa{position:fixed;right:18px;bottom:18px;background:#20bd5a;color:white;padding:14px 18px;border-radius:50px;z-index:200;font-weight:bold;font-size:13px;box-shadow:0 4px 15px #0003}
-    .policy{max-width:900px;margin:30px auto;padding:25px 20px;border-bottom:1px solid #eee}
-    .policy h2{font-size:21px;margin-bottom:10px}
-    .policy p{font-size:13px;color:#666;margin:7px 0}
-    @media(max-width:850px){
-      .categories,.products{grid-template-columns:repeat(2,1fr)}
-      .navlinks{gap:12px;font-size:12px}
-      .navbtn{display:none}
-      .hero{min-height:420px}
-    }
-    @media(max-width:550px){
-      .nav{padding:12px 14px;flex-wrap:wrap}
-      .logo{font-size:23px}
-      .navlinks{width:100%;overflow-x:auto;white-space:nowrap;padding:5px 0}
-      .hero{min-height:430px}
-      .hero-content{padding:45px 20px}
-      .hero p{font-size:14px}
-      .section{padding:45px 14px}
-      .section-head h2{font-size:25px}
-      .categories{gap:10px}
-      .category{height:190px}
-      .category-title{left:11px;bottom:12px}
-      .category-title h3{font-size:16px}
-      .products{gap:11px}
-      .product img{height:170px}
-      .product-info{padding:10px}
-      .product h3{font-size:14px}
-      .product p{font-size:11px}
-      .banner{grid-template-columns:1fr}
-      .banner img{height:230px}
-      .banner-text{padding:25px 20px}
-      .banner-text h2{font-size:27px}
-      .features{grid-template-columns:1fr}
-      .footer-inner{grid-template-columns:1fr;gap:20px}
-    }
-  </style>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#fff;line-height:1.6;padding-bottom:75px}
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block;object-fit:cover}
+button{cursor:pointer;border:0}
+:root{--dark:#171717;--gold:#c49a55;--light:#f8f6f2}
+
+.topbar{background:var(--dark);color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:1px}
+header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px #0000000b}
+.nav{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:27px;font-weight:800;letter-spacing:2px;color:var(--dark)}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:600}
+.navlinks a:hover{color:var(--gold)}
+.navbtn{background:var(--dark);color:#fff;padding:11px 18px;border-radius:4px;font-size:13px}
+
+.hero{min-height:490px;background:linear-gradient(90deg,#0009,#0002),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
+.hero-content{max-width:1200px;width:100%;margin:auto;padding:65px 25px}
+.eyebrow{color:#e9c78d;letter-spacing:3px;font-size:12px;font-weight:bold}
+.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;max-width:650px;margin:15px 0}
+.hero p{max-width:490px;color:#eee;font-size:16px;margin-bottom:28px}
+.btn{display:inline-block;padding:13px 23px;border-radius:4px;font-size:13px;font-weight:bold;letter-spacing:.5px;margin:4px}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-white{background:white;color:#222}
+
+.section{max-width:1200px;margin:auto;padding:65px 20px}
+.section-head{text-align:center;margin-bottom:32px}
+.section-head small{color:var(--gold);font-weight:bold;letter-spacing:2px}
+.section-head h2{font-size:30px;margin:7px 0;color:#222}
+.section-head p{color:#777;font-size:14px}
+
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.category{position:relative;height:260px;overflow:hidden;border-radius:7px;background:#eee}
+.category img{height:100%;transition:.5s}
+.category:hover img{transform:scale(1.07)}
+.category:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#0009)}
+.category-title{position:absolute;z-index:1;bottom:18px;left:18px;color:#fff}
+.category-title h3{font-size:21px}
+.category-title span{font-size:12px}
+
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.product{border:1px solid #eee;border-radius:7px;overflow:hidden;background:#fff;transition:.25s}
+.product:hover{box-shadow:0 8px 25px #00000012;transform:translateY(-4px)}
+.product img{height:245px;background:#f5f5f5}
+.product-info{padding:15px}
+.tag{font-size:10px;color:#a47a39;text-transform:uppercase;letter-spacing:1px;font-weight:bold}
+.product h3{font-size:16px;margin:5px 0}
+.product p{font-size:12px;color:#777;margin-bottom:12px}
+.product-phone{font-size:13px!important;font-weight:bold;color:#222!important;margin:8px 0!important}
+.product-phone a{color:#1769e0}
+.order-btn{display:block;text-align:center;background:var(--dark);color:white;padding:11px;border-radius:4px;font-size:12px;font-weight:bold;margin-top:7px}
+.order-btn:hover{background:var(--gold)}
+.call-product{background:#1769e0}
+
+.banner{background:var(--light);display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.banner img{height:350px}
+.banner-text{padding:40px}
+.banner-text h2{font-size:32px;line-height:1.2;margin:10px 0}
+.banner-text p{color:#666;font-size:14px;margin-bottom:18px}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{text-align:center;padding:25px 15px;border:1px solid #eee;border-radius:7px}
+.feature .emoji{font-size:30px}
+.feature h3{font-size:16px;margin:10px 0 5px}
+.feature p{font-size:13px;color:#777}
+
+.contact{background:#171717;color:white;text-align:center;padding:55px 20px}
+.contact h2{font-size:30px;margin-bottom:10px}
+.contact p{color:#ccc;font-size:14px;margin:8px auto;max-width:650px}
+.contact-details{margin:22px auto;line-height:2;font-size:14px}
+.contact-details a{color:#fff}
+
+footer{background:#101010;color:#ccc;padding:35px 20px}
+.footer-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3{color:white;margin-bottom:12px}
+footer p,footer a{font-size:13px;color:#bbb}
+footer a{display:block;margin:7px 0}
+footer a:hover{color:var(--gold)}
+.copyright{text-align:center;border-top:1px solid #333;margin-top:25px;padding-top:20px;font-size:12px;color:#999}
+
+.float-actions{position:fixed;right:14px;bottom:15px;z-index:999;display:flex;flex-direction:column;gap:9px}
+.float-actions a{display:block;color:white;text-align:center;padding:12px 17px;border-radius:40px;font-size:13px;font-weight:bold;box-shadow:0 4px 15px #0003}
+.call-float{background:#1769e0}
+.wa-float{background:#20bd5a}
+
+.policy{max-width:900px;margin:30px auto;padding:25px 20px;border-bottom:1px solid #eee}
+.policy h2{font-size:21px;margin-bottom:10px}
+.policy p{font-size:13px;color:#666;margin:7px 0}
+
+@media(max-width:850px){
+.categories,.products{grid-template-columns:repeat(2,1fr)}
+.navlinks{gap:12px;font-size:12px}
+.navbtn{display:none}
+.hero{min-height:420px}
+}
+@media(max-width:550px){
+.nav{padding:12px 14px;flex-wrap:wrap}
+.logo{font-size:23px}
+.navlinks{width:100%;overflow-x:auto;white-space:nowrap;padding:5px 0}
+.hero{min-height:430px}
+.hero-content{padding:45px 20px}
+.hero p{font-size:14px}
+.section{padding:45px 14px}
+.section-head h2{font-size:25px}
+.categories{gap:10px}
+.category{height:190px}
+.category-title{left:11px;bottom:12px}
+.category-title h3{font-size:16px}
+.products{gap:11px}
+.product img{height:170px}
+.product-info{padding:10px}
+.product h3{font-size:14px}
+.product p{font-size:11px}
+.product-phone{font-size:11px!important}
+.order-btn{font-size:10px;padding:10px 5px}
+.banner{grid-template-columns:1fr}
+.banner img{height:230px}
+.banner-text{padding:25px 20px}
+.banner-text h2{font-size:27px}
+.features{grid-template-columns:1fr}
+.footer-inner{grid-template-columns:1fr;gap:20px}
+.float-actions{right:10px;bottom:10px}
+.float-actions a{padding:11px 14px;font-size:12px}
+}
+</style>
 </head>
 
 <body>
@@ -119,254 +142,289 @@
 <div class="topbar">WELCOME TO PRIYANKARAI • FASHION, BEAUTY & LIFESTYLE</div>
 
 <header>
-  <nav class="nav">
-    <a class="logo" href="#">PRIYANKA<span>RAI</span></a>
-    <div class="navlinks">
-      <a href="#home">Home</a>
-      <a href="#categories">Categories</a>
-      <a href="#products">Products</a>
-      <a href="#about">About Us</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a class="navbtn" href="https://wa.me/919973991384">SHOP ON WHATSAPP</a>
-  </nav>
+<nav class="nav">
+<a class="logo" href="#">PRIYANKA<span>RAI</span></a>
+<div class="navlinks">
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</div>
+<a class="navbtn" href="https://wa.me/919973991384">SHOP ON WHATSAPP</a>
+</nav>
 </header>
 
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">YOUR STYLE • YOUR CHOICE</div>
-    <h1>Discover Your Perfect Style</h1>
-    <p>Explore fashion, beauty and everyday essentials in one place. Find products you love and contact us for availability and ordering.</p>
-    <a class="btn btn-gold" href="#categories">EXPLORE COLLECTION</a>
-    <a class="btn btn-white" href="https://wa.me/919973991384">CONTACT US</a>
-  </div>
+<div class="hero-content">
+<div class="eyebrow">YOUR STYLE • YOUR CHOICE</div>
+<h1>Discover Your Perfect Style</h1>
+<p>Explore fashion, beauty and everyday essentials in one place. Find products you love and contact us for availability and ordering.</p>
+<a class="btn btn-gold" href="#categories">EXPLORE COLLECTION</a>
+<a class="btn btn-white" href="https://wa.me/919973991384">CONTACT US</a>
+</div>
 </section>
 
 <section class="section" id="categories">
-  <div class="section-head">
-    <small>EXPLORE OUR STORE</small>
-    <h2>Shop By Category</h2>
-    <p>Discover something special from our collections.</p>
-  </div>
-
-  <div class="categories">
-    <a class="category" href="#men">
-      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=700&q=85" alt="Men's fashion">
-      <div class="category-title"><h3>Men's Collection</h3><span>Explore men's styles →</span></div>
-    </a>
-    <a class="category" href="#women">
-      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" alt="Women's fashion">
-      <div class="category-title"><h3>Women's Collection</h3><span>Explore women's styles →</span></div>
-    </a>
-    <a class="category" href="#cosmetics">
-      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85" alt="Cosmetics">
-      <div class="category-title"><h3>Cosmetics</h3><span>Beauty essentials →</span></div>
-    </a>
-    <a class="category" href="#essentials">
-      <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85" alt="Everyday essentials">
-      <div class="category-title"><h3>Essentials</h3><span>Everyday favourites →</span></div>
-    </a>
-  </div>
+<div class="section-head">
+<small>EXPLORE OUR STORE</small>
+<h2>Shop By Category</h2>
+<p>Discover something special from our collections.</p>
+</div>
+<div class="categories">
+<a class="category" href="#men">
+<img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=700&q=85" alt="Men's fashion">
+<div class="category-title"><h3>Men's Collection</h3><span>Explore men's styles →</span></div>
+</a>
+<a class="category" href="#women">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" alt="Women's fashion">
+<div class="category-title"><h3>Women's Collection</h3><span>Explore women's styles →</span></div>
+</a>
+<a class="category" href="#cosmetics">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85" alt="Cosmetics">
+<div class="category-title"><h3>Cosmetics</h3><span>Beauty essentials →</span></div>
+</a>
+<a class="category" href="#essentials">
+<img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85" alt="Everyday essentials">
+<div class="category-title"><h3>Essentials</h3><span>Everyday favourites →</span></div>
+</a>
+</div>
 </section>
 
 <section class="section" id="products" style="background:#faf9f7;max-width:none">
-  <div style="max-width:1200px;margin:auto">
-    <div class="section-head">
-      <small>OUR PICKS</small>
-      <h2>Explore Our Products</h2>
-      <p>See something you like? Contact us to check its price and availability.</p>
-    </div>
+<div style="max-width:1200px;margin:auto">
+<div class="section-head">
+<small>OUR PICKS</small>
+<h2>Explore Our Products</h2>
+<p>See something you like? Contact us to check its price and availability.</p>
+</div>
 
-    <div class="products">
+<div class="products">
 
-      <div class="product" id="men">
-        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85" alt="Men's casual t-shirt">
-        <div class="product-info">
-          <span class="tag">Men's Collection</span>
-          <h3>Men's Casual Wear</h3>
-          <p>Check available styles, sizes and colours.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Men%27s%20Casual%20Wear.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product" id="men">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85" alt="Men's casual t-shirt">
+<div class="product-info">
+<span class="tag">Men's Collection</span>
+<h3>Men's Casual Wear</h3>
+<p>Check available styles, sizes and colours.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Men%27s%20Casual%20Wear.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Men's fashion">
-        <div class="product-info">
-          <span class="tag">Men's Collection</span>
-          <h3>Men's Fashion</h3>
-          <p>Explore current fashion options.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Men%27s%20Fashion.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Men's fashion">
+<div class="product-info">
+<span class="tag">Men's Collection</span>
+<h3>Men's Fashion</h3>
+<p>Explore current fashion options.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Men%27s%20Fashion.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product" id="women">
-        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="Women's fashion">
-        <div class="product-info">
-          <span class="tag">Women's Collection</span>
-          <h3>Women's Fashion</h3>
-          <p>Discover clothing and lifestyle styles.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Women%27s%20Fashion.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product" id="women">
+<img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="Women's fashion">
+<div class="product-info">
+<span class="tag">Women's Collection</span>
+<h3>Women's Fashion</h3>
+<p>Discover clothing and lifestyle styles.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Women%27s%20Fashion.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Women's clothing">
-        <div class="product-info">
-          <span class="tag">Women's Collection</span>
-          <h3>Women's Style & Wear</h3>
-          <p>Ask us about available designs.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Women%27s%20Style%20and%20Wear.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Women's clothing">
+<div class="product-info">
+<span class="tag">Women's Collection</span>
+<h3>Women's Style & Wear</h3>
+<p>Ask us about available designs.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Women%27s%20Style%20and%20Wear.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product" id="cosmetics">
-        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85" alt="Makeup products">
-        <div class="product-info">
-          <span class="tag">Cosmetics</span>
-          <h3>Makeup Collection</h3>
-          <p>Explore beauty and makeup products.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Makeup%20Products.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product" id="cosmetics">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=85" alt="Makeup products">
+<div class="product-info">
+<span class="tag">Cosmetics</span>
+<h3>Makeup Collection</h3>
+<p>Explore beauty and makeup products.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Makeup%20Products.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="Skincare products">
-        <div class="product-info">
-          <span class="tag">Cosmetics</span>
-          <h3>Skin Care</h3>
-          <p>Ask about skincare availability.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Skin%20Care%20Products.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="Skincare products">
+<div class="product-info">
+<span class="tag">Cosmetics</span>
+<h3>Skin Care</h3>
+<p>Ask about skincare availability.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Skin%20Care%20Products.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product" id="essentials">
-        <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85" alt="Everyday essentials">
-        <div class="product-info">
-          <span class="tag">Essentials</span>
-          <h3>Everyday Essentials</h3>
-          <p>Explore useful everyday products.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Everyday%20Essentials.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product" id="essentials">
+<img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=85" alt="Everyday essentials">
+<div class="product-info">
+<span class="tag">Essentials</span>
+<h3>Everyday Essentials</h3>
+<p>Explore useful everyday products.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Everyday%20Essentials.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=85" alt="Lifestyle accessories">
-        <div class="product-info">
-          <span class="tag">Lifestyle</span>
-          <h3>Lifestyle Accessories</h3>
-          <p>Contact us for product details.</p>
-          <a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Lifestyle%20Accessories.">ENQUIRE ON WHATSAPP</a>
-        </div>
-      </div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=85" alt="Lifestyle accessories">
+<div class="product-info">
+<span class="tag">Lifestyle</span>
+<h3>Lifestyle Accessories</h3>
+<p>Contact us for product details.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Lifestyle%20Accessories.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
 
-    </div>
-  </div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=700&q=85" alt="Women's dresses">
+<div class="product-info">
+<span class="tag">Women's Collection</span>
+<h3>Women's Dresses</h3>
+<p>Explore dress styles and available designs.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Women%27s%20Dresses.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Watches and accessories">
+<div class="product-info">
+<span class="tag">Lifestyle</span>
+<h3>Watches & Accessories</h3>
+<p>Ask about available watches and accessories.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Watches%20and%20Accessories.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=85" alt="Lipstick and makeup">
+<div class="product-info">
+<span class="tag">Cosmetics</span>
+<h3>Lipstick & Makeup</h3>
+<p>Enquire about makeup products and shades.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Lipstick%20and%20Makeup.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=85" alt="Beauty and skincare">
+<div class="product-info">
+<span class="tag">Cosmetics</span>
+<h3>Beauty & Skin Care</h3>
+<p>Contact us for skincare product details.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Beauty%20and%20Skin%20Care.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85" alt="Fashion footwear">
+<div class="product-info">
+<span class="tag">Lifestyle</span>
+<h3>Fashion Footwear</h3>
+<p>Ask about footwear styles and sizes.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Fashion%20Footwear.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85" alt="Handbags and accessories">
+<div class="product-info">
+<span class="tag">Women's Collection</span>
+<h3>Handbags & Accessories</h3>
+<p>Explore bags and fashion accessories.</p>
+<p class="product-phone">📞 <a href="tel:+919973991384">+91 99739 91384</a></p>
+<a class="order-btn" href="https://wa.me/919973991384?text=Hello%2C%20I%20want%20to%20know%20about%20Handbags%20and%20Accessories.">ENQUIRE ON WHATSAPP</a>
+<a class="order-btn call-product" href="tel:+919973991384">📞 CALL NOW</a>
+</div>
+</div>
+
+</div>
+</div>
 </section>
 
 <section class="banner" id="about">
-  <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=85" alt="Priyankarai shopping">
-  <div class="banner-text">
-    <small style="color:#b58a48;letter-spacing:2px;font-weight:bold">WELCOME TO PRIYANKARAI</small>
-    <h2>Shopping Made Simple</h2>
-    <p>At Priyankarai, we bring together fashion, cosmetics and everyday essentials. Browse our collections, contact us to confirm product details and place your order conveniently through WhatsApp or phone.</p>
-    <a class="btn btn-gold" href="https://wa.me/919973991384">CHAT WITH US</a>
-  </div>
+<img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=85" alt="Priyankarai shopping">
+<div class="banner-text">
+<small style="color:#b58a48;letter-spacing:2px;font-weight:bold">WELCOME TO PRIYANKARAI</small>
+<h2>Shopping Made Simple</h2>
+<p>At Priyankarai, we bring together fashion, cosmetics and everyday essentials. Browse our collections, contact us to confirm product details and place your order conveniently through WhatsApp or phone.</p>
+<a class="btn btn-gold" href="https://wa.me/919973991384">CHAT WITH US</a>
+</div>
 </section>
 
 <section class="section">
-  <div class="section-head">
-    <small>WHY SHOP WITH US</small>
-    <h2>A Simple Shopping Experience</h2>
-  </div>
-  <div class="features">
-    <div class="feature">
-      <div class="emoji">🛍️</div>
-      <h3>Multiple Categories</h3>
-      <p>Fashion, cosmetics and everyday essentials in one place.</p>
-    </div>
-    <div class="feature">
-      <div class="emoji">💬</div>
-      <h3>Easy WhatsApp Enquiry</h3>
-      <p>Ask us about product details, sizes, colours and prices.</p>
-    </div>
-    <div class="feature">
-      <div class="emoji">📦</div>
-      <h3>Order Assistance</h3>
-      <p>We help you confirm availability and order details before confirmation.</p>
-    </div>
-  </div>
+<div class="section-head">
+<small>WHY SHOP WITH US</small>
+<h2>A Simple Shopping Experience</h2>
+</div>
+<div class="features">
+<div class="feature">
+<div class="emoji">🛍️</div>
+<h3>Multiple Categories</h3>
+<p>Fashion, cosmetics and everyday essentials in one place.</p>
+</div>
+<div class="feature">
+<div class="emoji">💬</div>
+<h3>Easy WhatsApp Enquiry</h3>
+<p>Ask us about product details, sizes, colours and prices.</p>
+</div>
+<div class="feature">
+<div class="emoji">📦</div>
+<h3>Order Assistance</h3>
+<p>We help you confirm availability and order details before confirmation.</p>
+</div>
+</div>
 </section>
 
 <section class="contact" id="contact">
-  <small style="color:#e4bd7c;letter-spacing:2px">WE ARE HERE TO HELP</small>
-  <h2>Have a Question? Contact Us</h2>
-  <p>For product enquiries, orders, availability and customer support, contact us through WhatsApp or phone.</p>
-  <div class="contact-details">
-    <div>📞 Phone: +91 99739 91384</div>
-    <div>📍 Ground Floor, KH NO, Block B, Near Salempur Maira, Salempur Majra, New Delhi, Delhi, India.</div>
-  </div>
-  <a class="btn btn-gold" href="https://wa.me/919973991384">WHATSAPP US</a>
-  <a class="btn btn-white" href="tel:+919973991384">CALL NOW</a>
+<small style="color:#e4bd7c;letter-spacing:2px">WE ARE HERE TO HELP</small>
+<h2>Have a Question? Contact Us</h2>
+<p>For product enquiries, orders, availability and customer support, contact us through WhatsApp or phone.</p>
+<div class="contact-details">
+<div>📞 Phone: <a href="tel:+919973991384">+91 99739 91384</a></div>
+<div>📍 Ground Floor, KH NO, Block B, Near Salempur Maira, Salempur Majra, New Delhi, Delhi, India.</div>
+</div>
+<a class="btn btn-gold" href="https://wa.me/919973991384">WHATSAPP US</a>
+<a class="btn btn-white" href="tel:+919973991384">CALL NOW</a>
 </section>
 
 <footer>
-  <div class="footer-inner">
-    <div>
-      <h3 class="logo" style="color:white">PRIYANKA<span>RAI</span></h3>
-      <p>Fashion, cosmetics and lifestyle shopping. Explore our collections and contact us for product availability and orders.</p>
-    </div>
-    <div>
-      <h3>Quick Links</h3>
-      <a href="#home">Home</a>
-      <a href="#categories">Categories</a>
-      <a href="#products">Products</a>
-      <a href="#about">About Us</a>
-      <a href="#contact">Contact Us</a>
-    </div>
-    <div>
-      <h3>Customer Support</h3>
-      <a href="#privacy-policy">Privacy Policy</a>
-      <a href="#shipping-policy">Shipping & Delivery</a>
-      <a href="#return-refund-policy">Return & Refund Policy</a>
-      <a href="#terms-conditions">Terms & Conditions</a>
-      <a href="https://wa.me/919973991384">WhatsApp Support</a>
-    </div>
-  </div>
-  <div class="copyright">© 2026 Priyankarai. All Rights Reserved.</div>
-</footer>
-
-<a class="float-wa" href="https://wa.me/919973991384">💬 WhatsApp</a>
-
-<!-- POLICIES -->
-
-<section class="policy" id="privacy-policy">
-  <h2>Privacy Policy</h2>
-  <p>Priyankarai respects your privacy. We may collect information such as your name, phone number, delivery address and order details when you contact us or place an order.</p>
-  <p>This information is used to respond to enquiries, process orders, coordinate delivery and provide customer support. We do not intentionally sell your personal information.</p>
-  <p>When you use WhatsApp or other third-party services, their own privacy policies also apply. For privacy-related questions, contact us at +91 99739 91384.</p>
-</section>
-
-<section class="policy" id="shipping-policy">
-  <h2>Shipping & Delivery Policy</h2>
-  <p>Customers can browse our website and contact us by WhatsApp or phone to enquire about products and place orders.</p>
-  <p>Product availability, delivery charges and estimated delivery timelines are communicated before order confirmation. Delivery may be arranged through suitable courier or logistics partners depending on the location and availability.</p>
-  <p>Customers should provide accurate contact and delivery details. For delivery-related assistance, contact our customer support.</p>
-</section>
-
-<section class="policy" id="return-refund-policy">
-  <h2>Return, Refund & Cancellation Policy</h2>
-  <p>Please check product details and confirm your order before purchase. If you receive a damaged, defective or incorrect product, contact us with your order details and clear photographs as soon as possible, preferably within 48 hours of delivery.</p>
-  <p>Return or replacement requests will be reviewed according to the product condition and applicable rules. Used, opened or personal-care products may not be eligible for return except where required by applicable law or in cases of defects or incorrect items.</p>
-  <p>Cancellation requests should be made before dispatch. Approved refunds will be processed through the original payment method where possible or another mutually agreed method.</p>
-</section>
-
-<section class="policy" id="terms-conditions">
-  <h2>Terms & Conditions</h2>
-  <p>Priyankarai offers men's and women's fashion, cosmetics and everyday essentials. Product images are for general display and actual product details, colours or packaging may vary.</p>
-  <p>Customers can contact us through WhatsApp or phone to enquire and place orders. An order is confirmed only after product availability, final price, delivery details and payment arrangements have been agreed.</p>
-  <p>Any displayed or sample prices are for reference unless specifically confirmed by us. Delivery, returns and refunds are subject to the relevant policies and applicable laws.</p>
-  <p>For questions about these terms, contact +91 99739 91384.</p>
-</section>
-
-</body>
-</html>
+<div class="footer-inner">
+<div>
+<h3 class="logo" style="color:white">PRIYANKA<span>RAI</span></h3>
+<p>Fashion, cosmetics and lifestyle shopping. Explore our collections and contact us for product availability and orders.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<a href="#home">Hom
