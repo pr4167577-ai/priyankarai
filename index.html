@@ -428,3 +428,85 @@ footer a:hover{color:var(--gold)}
 <div>
 <h3>Quick Links</h3>
 <a href="#home">Hom
+
+
+<!-- PRiyankarai Top Call Bar -->
+<style>
+.pr-call-top {
+  position: sticky;
+  top: 0;
+  z-index: 999999;
+  width: 100%;
+  box-sizing: border-box;
+  background: #171717;
+  color: #ffffff;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.pr-call-top .pr-phone {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.pr-call-top .pr-call-btn {
+  background: #d6a34d;
+  color: #171717;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.pr-call-top .pr-call-btn:hover {
+  background: #ffffff;
+}
+
+@media(max-width: 380px) {
+  .pr-call-top {
+    gap: 8px;
+    padding: 10px 6px;
+  }
+  .pr-call-top .pr-phone {
+    font-size: 14px;
+  }
+  .pr-call-top .pr-call-btn {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  if (document.getElementById('pr-call-top')) return;
+
+  var bar = document.createElement('div');
+  bar.id = 'pr-call-top';
+  bar.className = 'pr-call-top';
+
+  bar.innerHTML = `
+    <a class="pr-phone" href="tel:+919973991384">
+      ☎ +91 99739 91384
+    </a>
+    <a class="pr-call-btn" href="tel:+919973991384">
+      CALL NOW
+    </a>
+  `;
+
+  document.body.insertBefore(bar, document.body.firstChild);
+})();
+</script>
+<!-- End PRiyankarai Top Call Bar -->
+
+  
