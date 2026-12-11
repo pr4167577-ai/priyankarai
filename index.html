@@ -992,5 +992,203 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 <!-- END PRIYANKARAI POLICIES -->
 
   
+<!-- PRIYANKARAI BEAUTY STORE START -->
+<style>
+#priya-beauty{font-family:Arial,sans-serif;background:#fff;padding:25px 13px;margin:20px auto;max-width:1200px;color:#222}
+#priya-beauty *{box-sizing:border-box}
+#priya-beauty .pb-head{text-align:center;margin-bottom:20px}
+#priya-beauty .pb-head h2{font-size:28px;margin:5px 0;color:#202020}
+#priya-beauty .pb-head p{color:#777;font-size:14px}
+#priya-beauty .pb-search{display:block;width:100%;max-width:520px;margin:18px auto;padding:14px 18px;border:1px solid #ddd;border-radius:30px;font-size:15px}
+#priya-beauty .pb-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:20px 0}
+#priya-beauty .pb-tabs button{border:1px solid #222;background:white;border-radius:25px;padding:10px 16px;cursor:pointer}
+#priya-beauty .pb-tabs button.active{background:#222;color:white}
+#priya-beauty .pb-section-title{font-size:21px;margin:27px 0 14px;border-left:4px solid #d66b91;padding-left:10px}
+#priya-beauty .pb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+#priya-beauty .pb-card{border:1px solid #eee;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #0000000c;background:#fff}
+#priya-beauty .pb-card img{width:100%;height:180px;object-fit:cover;display:block;background:#f7f7f7}
+#priya-beauty .pb-info{padding:11px}
+#priya-beauty .pb-info h3{font-size:14px;min-height:34px;margin:0 0 8px}
+#priya-beauty .pb-price{font-weight:bold;font-size:17px;margin:8px 0}
+#priya-beauty .pb-btn{width:100%;border:0;padding:10px 5px;border-radius:7px;background:#222;color:#fff;margin-top:5px;cursor:pointer;font-size:13px}
+#priya-beauty .pb-buy{background:#16834a}
+#priya-beauty .pb-note{text-align:center;color:#888;font-size:12px;margin:22px 0}
+@media(max-width:700px){#priya-beauty .pb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#priya-beauty .pb-card img{height:150px}#priya-beauty .pb-info{padding:9px}#priya-beauty .pb-head h2{font-size:24px}}
+</style>
+
+<section id="priya-beauty">
+  <div class="pb-head">
+    <h2>EXPLORE OUR STORE</h2>
+    <p>Shop By Category</p>
+    <p>Discover Beauty, Fashion & Everyday Essentials</p>
+  </div>
+
+  <input class="pb-search" id="pbSearch" type="search" placeholder="Search cosmetics, skincare, fashion...">
+
+  <div class="pb-tabs">
+    <button class="active" data-filter="all">All Products</button>
+    <button data-filter="cosmetic">Cosmetics & Beauty</button>
+    <button data-filter="fashion">Fashion</button>
+    <button data-filter="accessories">Accessories</button>
+  </div>
+
+  <h3 class="pb-section-title">💄 Beauty & Cosmetics</h3>
+  <div class="pb-grid">
+
+    <div class="pb-card" data-category="cosmetic" data-name="Face Serum">
+      <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=600&q=85" alt="Face serum">
+      <div class="pb-info"><h3>Premium Face Serum</h3><div class="pb-price">₹499</div>
+      <button class="pb-btn" onclick="pbAdd('Premium Face Serum',499)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Premium Face Serum',499)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Skincare Cream">
+      <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=85" alt="Skincare cream">
+      <div class="pb-info"><h3>Daily Skincare Cream</h3><div class="pb-price">₹399</div>
+      <button class="pb-btn" onclick="pbAdd('Daily Skincare Cream',399)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Daily Skincare Cream',399)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Perfume">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=85" alt="Perfume">
+      <div class="pb-info"><h3>Elegant Perfume</h3><div class="pb-price">₹699</div>
+      <button class="pb-btn" onclick="pbAdd('Elegant Perfume',699)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Elegant Perfume',699)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Beauty Makeup">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=85" alt="Makeup">
+      <div class="pb-info"><h3>Beauty Makeup Kit</h3><div class="pb-price">₹899</div>
+      <button class="pb-btn" onclick="pbAdd('Beauty Makeup Kit',899)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Beauty Makeup Kit',899)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Lipstick">
+      <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=85" alt="Lipstick">
+      <div class="pb-info"><h3>Matte Finish Lipstick</h3><div class="pb-price">₹299</div>
+      <button class="pb-btn" onclick="pbAdd('Matte Finish Lipstick',299)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Matte Finish Lipstick',299)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Face Wash">
+      <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=85" alt="Face wash">
+      <div class="pb-info"><h3>Gentle Face Wash</h3><div class="pb-price">₹249</div>
+      <button class="pb-btn" onclick="pbAdd('Gentle Face Wash',249)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Gentle Face Wash',249)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Sunscreen">
+      <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=85" alt="Skincare product">
+      <div class="pb-info"><h3>Daily Sunscreen</h3><div class="pb-price">₹349</div>
+      <button class="pb-btn" onclick="pbAdd('Daily Sunscreen',349)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Daily Sunscreen',349)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="cosmetic" data-name="Beauty Essentials">
+      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=85" alt="Beauty essentials">
+      <div class="pb-info"><h3>Beauty Essentials Set</h3><div class="pb-price">₹599</div>
+      <button class="pb-btn" onclick="pbAdd('Beauty Essentials Set',599)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Beauty Essentials Set',599)">Buy Now</button></div>
+    </div>
+
+  </div>
+
+  <h3 class="pb-section-title">👗 Fashion Collection</h3>
+  <div class="pb-grid">
+
+    <div class="pb-card" data-category="fashion" data-name="Ladies Handbag">
+      <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=85" alt="Handbag">
+      <div class="pb-info"><h3>Stylish Ladies Handbag</h3><div class="pb-price">₹899</div>
+      <button class="pb-btn" onclick="pbAdd('Stylish Ladies Handbag',899)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Stylish Ladies Handbag',899)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="fashion" data-name="Fashion Sneakers">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=85" alt="Sneakers">
+      <div class="pb-info"><h3>Fashion Sneakers</h3><div class="pb-price">₹1,299</div>
+      <button class="pb-btn" onclick="pbAdd('Fashion Sneakers',1299)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Fashion Sneakers',1299)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="fashion" data-name="Fashion Jacket">
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=85" alt="Jacket">
+      <div class="pb-info"><h3>Classic Fashion Jacket</h3><div class="pb-price">₹1,499</div>
+      <button class="pb-btn" onclick="pbAdd('Classic Fashion Jacket',1499)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Classic Fashion Jacket',1499)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="fashion" data-name="Casual Outfit">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=85" alt="Fashion outfit">
+      <div class="pb-info"><h3>Casual Fashion Outfit</h3><div class="pb-price">₹999</div>
+      <button class="pb-btn" onclick="pbAdd('Casual Fashion Outfit',999)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Casual Fashion Outfit',999)">Buy Now</button></div>
+    </div>
+
+  </div>
+
+  <h3 class="pb-section-title">⌚ Accessories</h3>
+  <div class="pb-grid">
+
+    <div class="pb-card" data-category="accessories" data-name="Wrist Watch">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=85" alt="Watch">
+      <div class="pb-info"><h3>Premium Wrist Watch</h3><div class="pb-price">₹1,499</div>
+      <button class="pb-btn" onclick="pbAdd('Premium Wrist Watch',1499)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Premium Wrist Watch',1499)">Buy Now</button></div>
+    </div>
+
+    <div class="pb-card" data-category="accessories" data-name="Sunglasses">
+      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=85" alt="Sunglasses">
+      <div class="pb-info"><h3>Premium Sunglasses</h3><div class="pb-price">₹599</div>
+      <button class="pb-btn" onclick="pbAdd('Premium Sunglasses',599)">Add to Cart</button><button class="pb-btn pb-buy" onclick="pbBuy('Premium Sunglasses',599)">Buy Now</button></div>
+    </div>
+
+  </div>
+  <p class="pb-note">Demo product listings. Please confirm actual product availability and prices before accepting orders.</p>
+</section>
+
+<script>
+(function(){
+  var root=document.getElementById('priya-beauty');
+  if(!root)return;
+
+  window.pbAdd=function(name,price){
+    alert(name+' added to your shopping list. Please use Buy Now to place your order.');
+  };
+
+  window.pbBuy=function(name,price){
+    var msg='Hello Priyankarai! I want to order '+name+'. Listed price: Rs. '+price+'. Please confirm availability.';
+    window.open('https://wa.me/919973991384?text='+encodeURIComponent(msg),'_blank');
+  };
+
+  var search=root.querySelector('#pbSearch');
+  var tabs=root.querySelectorAll('.pb-tabs button');
+  var cards=root.querySelectorAll('.pb-card');
+  var active='all';
+
+  function filter(){
+    var term=search.value.toLowerCase();
+    cards.forEach(function(card){
+      var category=card.getAttribute('data-category');
+      var name=card.getAttribute('data-name').toLowerCase();
+      card.style.display=(active==='all'||active===category)&&name.indexOf(term)!==-1?'':'none';
+    });
+    root.querySelectorAll('.pb-section-title').forEach(function(title){
+      var next=title.nextElementSibling;
+      var visible=next&&Array.from(next.querySelectorAll('.pb-card')).some(function(card){return card.style.display!=='none';});
+      title.style.display=visible?'':'none';
+    });
+  }
+
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      active=btn.getAttribute('data-filter');
+      filter();
+    });
+  });
+  search.addEventListener('input',filter);
+
+  // Place the shop immediately before the existing store heading.
+  var headings=Array.from(document.body.querySelectorAll('h1,h2,h3,h4,p,div,section'));
+  var target=headings.find(function(el){
+    return el!==root && !root.contains(el) &&
+      (el.textContent||'').replace(/\s+/g,' ').trim()==='EXPLORE OUR STORE Shop By Category';
+  });
+  if(target && target.parentNode){
+    target.parentNode.insertBefore(root,target);
+  }
+})();
+</script>
+<!-- PRIYANKARAI BEAUTY STORE END -->
+
+
 </body>
 </html>
