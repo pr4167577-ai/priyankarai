@@ -35,10 +35,11 @@ header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px #
 .navlinks{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:600}
 .navlinks a:hover{color:var(--gold)}
 .navbtn{background:var(--dark);color:#fff;padding:11px 18px;border-radius:4px;font-size:13px}
-
-.hero{min-height:490px;background:linear-gradient(90deg,#0009,#0002),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white}
-.hero-content{max-width:1200px;width:100%;margin:auto;padding:65px 25px}
-.eyebrow{color:#e9c78d;letter-spacing:3px;font-size:12px;font-weight:bold}
+.hero {
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.15)),
+    url("YOUR-IMAGE-LINK") center/cover no-repeat;
+}
 .hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;max-width:650px;margin:15px 0}
 .hero p{max-width:490px;color:#eee;font-size:16px;margin-bottom:28px}
 .btn{display:inline-block;padding:13px 23px;border-radius:4px;font-size:13px;font-weight:bold;letter-spacing:.5px;margin:4px}
@@ -173,14 +174,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 </nav>
 </header>
 
-<section class="hero" id="home">
-<div class="hero-content">
-<div class="eyebrow">YOUR STYLE • YOUR CHOICE</div>
-<h1>Discover Your Perfect Style</h1>
-<p>Explore fashion, beauty and everyday essentials in one place. Find products you love and contact us for availability and ordering.</p>
-<a class="btn btn-gold" href="#categories">EXPLORE COLLECTION</a>
-<a class="btn btn-white" href="https://wa.me/919973991384">CONTACT US</a>
-</div>
+ <section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">ANY PROBLEM RELATED QUERIES• YOUR CHOICE</div>
+    <h1>Discover Your Perfect Style</h1>
+    <p>Explore fashion, beauty and everyday essentials in one place. Find products you love and contact us for availability and ordering.</p>
+
+    <a class="btn btn-gold" href="#categories">EXPLORE COLLECTION</a>
+
+    <a class="btn btn-white" href="tel:+919973991384">
+      ☎ CALL NOW: +91 99739 91384
+    </a>
+  </div>
 </section>
 
 <section class="section" id="categories">
