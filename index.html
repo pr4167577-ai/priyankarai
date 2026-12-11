@@ -992,3 +992,269 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe>
 <!-- END PRIYANKARAI POLICIES -->
 
   
+<!-- PRIYANKARAI PREMIUM SHOPPING SECTION -->
+<section id="premium-shop">
+<style>
+#premium-shop {
+  font-family: Arial, sans-serif;
+  background: #f7f8fa;
+  color: #202124;
+  padding: 25px 12px;
+}
+#premium-shop * {box-sizing:border-box}
+#premium-shop .shop-wrap {max-width:1200px;margin:auto}
+#premium-shop .shop-head {
+  background:linear-gradient(120deg,#171717,#4b245e);
+  color:white;padding:30px 20px;border-radius:16px;
+  text-align:center;margin-bottom:22px;
+}
+#premium-shop .shop-head h2 {font-size:28px;margin:0 0 10px}
+#premium-shop .shop-head p {margin:0;color:#eee}
+#premium-shop .shop-search {
+  display:flex;gap:8px;margin:20px 0;flex-wrap:wrap;
+}
+#premium-shop input {
+  flex:1;min-width:180px;padding:13px;
+  border:1px solid #ddd;border-radius:9px;font-size:15px;
+}
+#premium-shop .filters {
+  display:flex;gap:8px;overflow-x:auto;
+  padding:5px 0 15px;
+}
+#premium-shop button {
+  cursor:pointer;border:0;border-radius:8px;
+  padding:11px 15px;font-weight:bold;
+}
+#premium-shop .filter-btn {background:white;color:#333;border:1px solid #ddd;white-space:nowrap}
+#premium-shop .filter-btn.active {background:#292033;color:white}
+#premium-shop .product-grid {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+}
+#premium-shop .product {
+  background:white;border-radius:12px;overflow:hidden;
+  box-shadow:0 3px 14px #0000000d;
+  border:1px solid #eee;
+}
+#premium-shop .product img {
+  width:100%;height:190px;object-fit:cover;display:block;
+  background:#eee;
+}
+#premium-shop .product-info {padding:12px}
+#premium-shop .product h3 {font-size:15px;margin:0 0 8px;min-height:36px}
+#premium-shop .category {font-size:11px;color:#777;text-transform:uppercase}
+#premium-shop .price {font-size:18px;font-weight:bold;color:#702b75}
+#premium-shop .old-price {font-size:12px;color:#999;text-decoration:line-through;margin-left:5px}
+#premium-shop .shop-actions {display:flex;gap:6px;margin-top:12px}
+#premium-shop .shop-actions button {flex:1;font-size:12px;padding:10px 5px}
+#premium-shop .cart-btn {background:#f0e7f5;color:#572766}
+#premium-shop .buy-btn {background:#572766;color:white}
+#premium-shop .cart-summary {
+  background:#fff;padding:15px;border-radius:12px;
+  margin:18px 0;border:1px solid #eee;
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+}
+#premium-shop .empty {text-align:center;padding:30px;display:none}
+#premium-shop .shop-footer {text-align:center;padding:25px;color:#777;font-size:13px}
+@media(max-width:750px){
+ #premium-shop .product-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #premium-shop .product img {height:155px}
+ #premium-shop .shop-head h2 {font-size:23px}
+}
+@media(max-width:360px){
+ #premium-shop .product img {height:125px}
+ #premium-shop .product h3 {font-size:13px}
+}
+</style>
+
+<div class="shop-wrap">
+  <div class="shop-head">
+    <h2>PRIYANKARAI PREMIUM STORE</h2>
+    <p>Discover Fashion, Beauty & Lifestyle Products</p>
+  </div>
+
+  <div class="shop-search">
+    <input id="ps-search" type="search" placeholder="Search products...">
+  </div>
+
+  <div class="filters" id="ps-filters">
+    <button class="filter-btn active" data-cat="All">All Products</button>
+    <button class="filter-btn" data-cat="Beauty">Beauty</button>
+    <button class="filter-btn" data-cat="Fashion">Fashion</button>
+    <button class="filter-btn" data-cat="Shoes">Shoes</button>
+    <button class="filter-btn" data-cat="Bags">Bags</button>
+    <button class="filter-btn" data-cat="Watches">Watches</button>
+    <button class="filter-btn" data-cat="Accessories">Accessories</button>
+  </div>
+
+  <div class="cart-summary">
+    <strong>🛒 My Cart: <span id="ps-count">0</span> items</strong>
+    <strong>Total: ₹<span id="ps-total">0</span></strong>
+  </div>
+
+  <div class="product-grid" id="ps-products">
+
+    <article class="product" data-cat="Beauty" data-name="Luxury skincare serum">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600&q=85" alt="Skincare serum" loading="lazy">
+      <div class="product-info">
+        <span class="category">Beauty</span>
+        <h3>Luxury Skincare Serum</h3>
+        <span class="price">₹499</span><span class="old-price">₹799</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="499">Add Cart</button>
+          <button class="buy-btn" data-name="Luxury Skincare Serum" data-price="499">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Beauty" data-name="Premium beauty cream">
+      <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600&q=85" alt="Beauty cream" loading="lazy">
+      <div class="product-info">
+        <span class="category">Beauty</span>
+        <h3>Premium Beauty Cream</h3>
+        <span class="price">₹349</span><span class="old-price">₹599</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="349">Add Cart</button>
+          <button class="buy-btn" data-name="Premium Beauty Cream" data-price="349">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Fashion" data-name="Classic fashion handbag">
+      <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85" alt="Handbag" loading="lazy">
+      <div class="product-info">
+        <span class="category">Bags</span>
+        <h3>Classic Fashion Handbag</h3>
+        <span class="price">₹899</span><span class="old-price">₹1,299</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="899">Add Cart</button>
+          <button class="buy-btn" data-name="Classic Fashion Handbag" data-price="899">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Shoes" data-name="Modern casual sneakers">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=85" alt="Sneakers" loading="lazy">
+      <div class="product-info">
+        <span class="category">Shoes</span>
+        <h3>Modern Casual Sneakers</h3>
+        <span class="price">₹1,199</span><span class="old-price">₹1,799</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="1199">Add Cart</button>
+          <button class="buy-btn" data-name="Modern Casual Sneakers" data-price="1199">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Watches" data-name="Elegant wrist watch">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=85" alt="Wrist watch" loading="lazy">
+      <div class="product-info">
+        <span class="category">Watches</span>
+        <h3>Elegant Wrist Watch</h3>
+        <span class="price">₹1,499</span><span class="old-price">₹2,199</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="1499">Add Cart</button>
+          <button class="buy-btn" data-name="Elegant Wrist Watch" data-price="1499">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Fashion" data-name="Classic sunglasses">
+      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=85" alt="Sunglasses" loading="lazy">
+      <div class="product-info">
+        <span class="category">Accessories</span>
+        <h3>Classic Sunglasses</h3>
+        <span class="price">₹599</span><span class="old-price">₹899</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="599">Add Cart</button>
+          <button class="buy-btn" data-name="Classic Sunglasses" data-price="599">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Fashion" data-name="Premium fashion jacket">
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=85" alt="Fashion jacket" loading="lazy">
+      <div class="product-info">
+        <span class="category">Fashion</span>
+        <h3>Premium Fashion Jacket</h3>
+        <span class="price">₹1,699</span><span class="old-price">₹2,499</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="1699">Add Cart</button>
+          <button class="buy-btn" data-name="Premium Fashion Jacket" data-price="1699">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product" data-cat="Accessories" data-name="Premium perfume">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&q=85" alt="Perfume" loading="lazy">
+      <div class="product-info">
+        <span class="category">Accessories</span>
+        <h3>Premium Perfume</h3>
+        <span class="price">₹799</span><span class="old-price">₹1,199</span>
+        <div class="shop-actions">
+          <button class="cart-btn" data-price="799">Add Cart</button>
+          <button class="buy-btn" data-name="Premium Perfume" data-price="799">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="empty" id="ps-empty">No products found.</div>
+  <div class="shop-footer">© Priyankarai — Shop Smart, Live Better.</div>
+</div>
+
+<script>
+(function(){
+ const root=document.getElementById('premium-shop');
+ if(!root) return;
+ let cart=[];
+ let category='All';
+ const cards=[...root.querySelectorAll('.product')];
+ const search=root.querySelector('#ps-search');
+
+ function render(){
+  const q=search.value.toLowerCase();
+  let shown=0;
+  cards.forEach(card=>{
+   const matchCat=category==='All'||card.dataset.cat===category;
+   const matchText=card.dataset.name.toLowerCase().includes(q);
+   card.style.display=matchCat&&matchText?'':'none';
+   if(matchCat&&matchText) shown++;
+  });
+  root.querySelector('#ps-empty').style.display=shown?'none':'block';
+  root.querySelector('#ps-count').textContent=cart.length;
+  root.querySelector('#ps-total').textContent=cart.reduce((s,x)=>s+x.price,0).toLocaleString('en-IN');
+ }
+
+ root.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+   category=btn.dataset.cat;
+   root.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active',b===btn));
+   render();
+  });
+ });
+ search.addEventListener('input',render);
+
+ root.querySelectorAll('.cart-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+   cart.push({price:Number(btn.dataset.price)});
+   render();
+   alert('Product added to your cart!');
+  });
+ });
+
+ root.querySelectorAll('.buy-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+   const name=btn.dataset.name;
+   const price=btn.dataset.price;
+   const message='Hello, I want to order '+name+' for ₹'+price+'. Please share availability and payment details.';
+   window.open('https://wa.me/919973991384?text='+encodeURIComponent(message),'_blank');
+  });
+ });
+ render();
+})();
+</script>
+</section>
+<!-- END PRIYANKARAI PREMIUM SHOP -->
+
